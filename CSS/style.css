@@ -1,0 +1,44 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; }
+.box { border: 2px solid hsl(0, 0%, 0%); margin: 1rem; padding: 1rem; position: relative; }
+
+/* Kotak 1 */
+.box-1 { display: flex; align-items: center; height: 150px; }
+.profile-photo { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; }
+.sidebar { margin-left: auto; }
+.menu-awal { display: flex; flex-direction: column width 200px; }
+.menu-box { background-color: white; color: black; padding: 15px; text-align: center; border: 1px solid black; margin: 0; }
+
+/* Kotak 2 */
+.box-2 { width: 100%; max-width: 1366px; height: 578px; background: url("../images/banner2.jpg") center/cover no-repeat; display: flex; align-items: center; justify-content: center; }
+.hero-text { background: rgba(255,255,255,0.8); padding: 1rem 2rem; text-align: left; }
+.hero-text h1 { font-size: 2rem; margin: 5px 0; }
+
+/* Kotak 3 */
+.box-3 { padding: 1rem; }
+.fac-title { text-align: left; margin-bottom: 1rem; }
+.fac-items { display: flex; flex-direction: column; align-items: left; }
+.fac-items .item { margin-bottom: 1rem; text-align: left; }
+.fac-items .item img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; }
+
+/* Kotak 4 */
+.box-4 { display: flex; justify-content: space-between; }
+.form-container { width: 48%; }
+#contactForm { display: flex; flex-direction: column; }
+#contactForm label { margin-top: 0.5rem; }
+#contactForm input, #contactForm textarea { padding: 0.5rem; margin-top: 0.5rem; }
+#contactForm button { margin-top: 1rem; padding: 0.7rem; width: 100%; }
+.info-container { width: 48%; }
+.info-box { border: 1px solid #999; padding: 1rem; }
+.info-box p { margin-bottom: 0.5rem; }
+
+/* Kotak 5 */
+.box-5 { text-align: right; }
+.created-by { font-style: italic; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .box-2 { height: auto; }
+  .box-4 { flex-direction: column; }
+  .form-container, .info-container { width: 100%; margin-bottom: 1rem; }
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Company</title>
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <!-- Kotak 1: Profile + Menu -->
+  <div class="box box-1">
+    <img src="Picture/Profile.jpg" class="profile-photo" alt="Profile Photo">
+    <nav class="sidebar">
+      <div class="menu-awal">
+        <div class="menu-box">Home</div>
+        <div class="menu-box">Our Profile</div>
+        <div class="menu-box">Achivements</div>
+        <div class="menu-box">Mesaage Us</div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Kotak 2: Hero Banner + Our Profile Button -->
+  <div class="box box-2">
+    <div class="hero-text">
+      <h1 id="greeting">Hi, Name</h1>
+      <p>Welcome to Website</p>
+      <p>ini adalah website latihan pertama</p>
+    </div>
+  </div>
+
+  <!-- Kotak 3: Our Facilitation -->
+  <div class="box box-3">
+    <h2 class="fac-title">Our Facilitation</h2>
+    <div class="fac-items">
+      <div class="item">
+        <img src="Picture/profesionalteacher.jpg" alt="Professional Teacher">
+        <p>Professional Teacher</p>
+      </div>
+      <div class="item">
+        <img src="Picture/sport field.jpg" alt="Sport Field">
+        <p>Sport Field</p>
+      </div>
+      <div class="item">
+        <img src="Picture/Clsroom.jpg" alt="Classroom">
+        <p>Classroom</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kotak 4: Form & Info -->
+  <div class="box box-4">
+    <!-- Form di kiri -->
+    <div class="form-container">
+      <h2>Message Us</h2>
+      <form id="contactForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="dob">Tanggal Lahir:</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <label>Jenis Kelamin:</label>
+        <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+        <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+
+        <label for="message">Pesan:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+      <div id="formOutput"></div>
+    </div>
+
+    <!-- Info di kanan -->
+    <div class="info-container">
+      <div class="info-box">
+        <p>Current Time: <span id="currentTime"></span></p>
+        <p>Nama : Cindi</p>
+        <p>Tanggal Lahir : 12/12/2005</p>
+        <p>Jenis Kelamin : Wanita</p>
+        <p>Pesan : Lagi belajar buat website</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kotak 5: Footer -->
+  <div class="box box-5">
+    <p class="created-by">Created by Cindi</p>
+  </div>
+
+  <!-- Link JS -->
+  <script src="JS/script.js"></script>
+</body>
+</html>
